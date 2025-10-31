@@ -3,7 +3,7 @@ A Scrapy project to scrape case details.
 
 ## Setup
 1. Clone the repo:
-   git clone https://github.com/yourusername/case-scraper.git
+   git clone https://github.com/huzaifa29khan/case-spider.git
    cd case-scraper
 
 Install dependencies:
